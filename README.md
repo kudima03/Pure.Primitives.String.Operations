@@ -22,6 +22,8 @@ String operations for **Pure** `IString` primitives — composable, immutable va
 | `CommaJoinedString` | Joins strings with a comma separator |
 | `SemicolonJoinedString` | Joins strings with a semicolon separator |
 | `ColonJoinedString` | Joins strings with a colon separator |
+| `JoinedString` | Joins strings with a custom `IString` separator |
+| `NewLineJoinedString` | Joins strings with `Environment.NewLine` as the separator |
 | `WrappedString` | Wraps a string with prefix and suffix delimiters |
 | `Substring` | Returns a slice of an `IString` |
 | `HexString` | Encodes a byte sequence as a hex `IString` |
