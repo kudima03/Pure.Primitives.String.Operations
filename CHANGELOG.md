@@ -17,7 +17,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   `x == null` on a non-null variable of a concrete type. Compare `TextValue`,
   `BoolValue` or `NumberValue` instead, and use `x is null`.
 - **Breaking:** Updated the **Pure.Primitives** dependency from 3.8.0 to
-  4.0.0. The `IChar` values that the string types enumerate now also throw
+  4.1.0. The `IChar` values that the string types enumerate now also throw
   from `Equals`, so compare their `CharValue` instead.
 
 ## [1.8.0] — 2026-11-11
