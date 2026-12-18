@@ -21,6 +21,11 @@ public sealed record AsciiWordCharactersCondition : IBool
                 )
             );
 
+    public bool Equals(AsciiWordCharactersCondition? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

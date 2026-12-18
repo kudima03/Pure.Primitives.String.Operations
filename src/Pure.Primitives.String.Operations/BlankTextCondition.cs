@@ -17,6 +17,11 @@ public sealed record BlankTextCondition : IBool
             ? throw new ArgumentException()
             : _values.All(x => string.IsNullOrWhiteSpace(x.TextValue));
 
+    public bool Equals(BlankTextCondition? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

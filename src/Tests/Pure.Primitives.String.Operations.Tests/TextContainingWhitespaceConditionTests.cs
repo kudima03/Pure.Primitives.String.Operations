@@ -74,6 +74,24 @@ public sealed record TextContainingWhitespaceConditionTests
     }
 
     [Fact]
+    public void ThrowsExceptionOnEquals()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new TextContainingWhitespaceCondition(new EmptyString()).Equals(
+                new TextContainingWhitespaceCondition(new EmptyString())
+            )
+        );
+    }
+
+    [Fact]
+    public void ThrowsExceptionOnEqualsWithAnotherType()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new TextContainingWhitespaceCondition(new EmptyString()).Equals(new object())
+        );
+    }
+
+    [Fact]
     public void ThrowsExceptionOnGetHashCode()
     {
         _ = Assert.Throws<NotSupportedException>(() =>

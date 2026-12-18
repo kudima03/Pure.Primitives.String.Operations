@@ -26,6 +26,11 @@ public sealed record WrappedString : IString
         return _concatenated.GetEnumerator();
     }
 
+    public bool Equals(WrappedString? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

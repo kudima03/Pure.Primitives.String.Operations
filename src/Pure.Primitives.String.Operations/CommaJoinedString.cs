@@ -23,6 +23,11 @@ public sealed record CommaJoinedString : IString
         return _joinedString.GetEnumerator();
     }
 
+    public bool Equals(CommaJoinedString? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

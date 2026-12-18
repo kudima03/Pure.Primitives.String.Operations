@@ -21,6 +21,11 @@ public sealed record TextLongerThanCondition : IBool
 
     public bool BoolValue => _length.NumberValue > _limit.NumberValue;
 
+    public bool Equals(TextLongerThanCondition? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

@@ -23,6 +23,11 @@ public sealed record SemicolonJoinedString : IString
         return _joinedString.GetEnumerator();
     }
 
+    public bool Equals(SemicolonJoinedString? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

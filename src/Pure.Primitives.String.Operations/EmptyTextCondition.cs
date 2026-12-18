@@ -17,6 +17,11 @@ public sealed record EmptyTextCondition : IBool
             ? throw new ArgumentException()
             : _values.All(x => x.TextValue.Length == 0);
 
+    public bool Equals(EmptyTextCondition? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

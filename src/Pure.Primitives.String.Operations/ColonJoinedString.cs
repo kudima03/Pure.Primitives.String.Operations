@@ -23,6 +23,11 @@ public sealed record ColonJoinedString : IString
         return _joinedString.GetEnumerator();
     }
 
+    public bool Equals(ColonJoinedString? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

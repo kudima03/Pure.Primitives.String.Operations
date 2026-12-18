@@ -17,6 +17,11 @@ public sealed record EqualCondition : IBool
             ? throw new ArgumentException()
             : _values.DistinctBy(x => x.TextValue).Count() == 1;
 
+    public bool Equals(EqualCondition? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

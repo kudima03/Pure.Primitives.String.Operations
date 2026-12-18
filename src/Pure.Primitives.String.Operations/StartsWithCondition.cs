@@ -18,6 +18,11 @@ public sealed record StartsWithCondition : IBool
     public bool BoolValue =>
         _text.TextValue.StartsWith(_prefix.TextValue, StringComparison.Ordinal);
 
+    public bool Equals(StartsWithCondition? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();
