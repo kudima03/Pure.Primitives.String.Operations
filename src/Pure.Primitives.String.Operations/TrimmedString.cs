@@ -20,6 +20,11 @@ public sealed record TrimmedString : IString
         return TextValue.Select(symbol => new Char.Char(symbol)).GetEnumerator();
     }
 
+    public bool Equals(TrimmedString? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

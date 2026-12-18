@@ -9,7 +9,7 @@ String operations for **Pure** `IString` primitives — composable, immutable va
 
 ## Overview
 
-`Pure.Primitives.String.Operations` provides sealed record types that perform concatenation, joining, slicing, trimming, encoding, measuring, and comparison operations over `IString` values. All types return `IString`, `IBool`, or `INumber<int>`, keeping results composable within the Pure type system.
+`Pure.Primitives.String.Operations` provides sealed record types that perform concatenation, joining, slicing, trimming, encoding, measuring, and comparison operations over `IString` values. All types return `IString`, `IBool`, or `INumber<int>`, keeping results composable within the Pure type system. All types implement `Equals`, `GetHashCode` and `ToString` as `throw new NotSupportedException()` — compare `TextValue`, `BoolValue` or `NumberValue` instead.
 
 ## Types
 

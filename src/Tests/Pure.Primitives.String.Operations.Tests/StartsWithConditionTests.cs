@@ -95,6 +95,26 @@ public sealed record StartsWithConditionTests
     }
 
     [Fact]
+    public void ThrowsExceptionOnEquals()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new StartsWithCondition(new EmptyString(), new EmptyString()).Equals(
+                new StartsWithCondition(new EmptyString(), new EmptyString())
+            )
+        );
+    }
+
+    [Fact]
+    public void ThrowsExceptionOnEqualsWithAnotherType()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new StartsWithCondition(new EmptyString(), new EmptyString()).Equals(
+                new object()
+            )
+        );
+    }
+
+    [Fact]
     public void ThrowsExceptionOnGetHashCode()
     {
         _ = Assert.Throws<NotSupportedException>(() =>

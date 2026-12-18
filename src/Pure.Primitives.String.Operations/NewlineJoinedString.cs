@@ -20,6 +20,11 @@ public sealed record NewLineJoinedString : IString
         return _joinedString.GetEnumerator();
     }
 
+    public bool Equals(NewLineJoinedString? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

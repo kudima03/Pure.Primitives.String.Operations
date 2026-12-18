@@ -14,6 +14,11 @@ public sealed record TextLength : INumber<int>
 
     public int NumberValue => _text.TextValue.Length;
 
+    public bool Equals(TextLength? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

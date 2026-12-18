@@ -17,6 +17,11 @@ public sealed record TextContainingWhitespaceCondition : IBool
             ? throw new ArgumentException()
             : _values.All(x => x.TextValue.Any(char.IsWhiteSpace));
 
+    public bool Equals(TextContainingWhitespaceCondition? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

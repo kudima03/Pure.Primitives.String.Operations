@@ -129,6 +129,26 @@ public sealed record SubstringTests
     }
 
     [Fact]
+    public void ThrowsExceptionOnEquals()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new Substring(new EmptyString(), new UShort(0), new UShort(0)).Equals(
+                new Substring(new EmptyString(), new UShort(0), new UShort(0))
+            )
+        );
+    }
+
+    [Fact]
+    public void ThrowsExceptionOnEqualsWithAnotherType()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new Substring(new EmptyString(), new UShort(0), new UShort(0)).Equals(
+                new object()
+            )
+        );
+    }
+
+    [Fact]
     public void ThrowsExceptionOnGetHashCode()
     {
         _ = Assert.Throws<NotSupportedException>(() =>

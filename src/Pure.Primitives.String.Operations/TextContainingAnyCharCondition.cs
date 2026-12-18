@@ -17,6 +17,11 @@ public sealed record TextContainingAnyCharCondition : IBool
 
     public bool BoolValue => _text.TextValue.Any(_characters.TextValue.Contains);
 
+    public bool Equals(TextContainingAnyCharCondition? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

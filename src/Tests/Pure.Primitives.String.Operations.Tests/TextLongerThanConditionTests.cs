@@ -57,6 +57,26 @@ public sealed record TextLongerThanConditionTests
     }
 
     [Fact]
+    public void ThrowsExceptionOnEquals()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new TextLongerThanCondition(new EmptyString(), new Zero<int>()).Equals(
+                new TextLongerThanCondition(new EmptyString(), new Zero<int>())
+            )
+        );
+    }
+
+    [Fact]
+    public void ThrowsExceptionOnEqualsWithAnotherType()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new TextLongerThanCondition(new EmptyString(), new Zero<int>()).Equals(
+                new object()
+            )
+        );
+    }
+
+    [Fact]
     public void ThrowsExceptionOnGetHashCode()
     {
         _ = Assert.Throws<NotSupportedException>(() =>

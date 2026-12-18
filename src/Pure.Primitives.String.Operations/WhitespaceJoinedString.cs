@@ -20,6 +20,11 @@ public sealed record WhitespaceJoinedString : IString
         return _joinedString.GetEnumerator();
     }
 
+    public bool Equals(WhitespaceJoinedString? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();
